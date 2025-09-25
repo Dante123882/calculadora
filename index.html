@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/estiloCalculadora.css">
+    <title>Js</title>
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <h2>Coloca tus numeros</h2>
+    <form action="" class="formulario">
+        <input type="text" name="numero1" id="numero1" placeholder="Ingresa el primer N">
+        <input type="text" name="numero2" id="numero2" placeholder="Ingresa el segundo N">
+        <input type="text" name="resultado" id="resultado" placeholder="Resultado" readonly>
+
+        <br/><br/>
+        <div class="button-grid">
+            <button type="button" onclick="calcularSuma()"> +</button>
+            <button type="button" onclick="calcularResta()"> -</button>
+            <button type="button" onclick="calcularmultiplicacion()">x</button>
+            <button type="button" onclick="calcularDivision()"> ÷ </button>
+        </div>
+    </form>
+</body>
+</html>
+
+<script>
+   function calcularSuma() {
+  
+    let numero1String = document.getElementById("numero1").value;
+    let numero2String = document.getElementById("numero2").value;
+
+    
+    let numero1 = parseFloat(numero1String);
+    let numero2 = parseFloat(numero2String);
+
+    
+    if (isNaN(numero1) || isNaN(numero2)) {
+        alert("Por favor, ingresa números válidos");
+        document.getElementById("numero1").value = "";
+        document.getElementById("numero2").value = "";
+        document.getElementById("resultado").value = "";
+        return;
+    }
+    let resultado = numero1 + numero2;
+    document.getElementById("resultado").value = resultado;
+    }
+</script>
+
+<!--   -------------------------------------------------------------------- -->
+<script>
+  function calcularResta() {
+  
+  let numero1String = document.getElementById("numero1").value;
+  let numero2String = document.getElementById("numero2").value;
+
+  
+  let numero1 = parseFloat(numero1String);
+  let numero2 = parseFloat(numero2String);
+
+  
+  if (isNaN(numero1) || isNaN(numero2)) {
+    alert("Por favor, ingresa números válidos");
+    document.getElementById("numero1").value = "";
+    document.getElementById("numero2").value = "";
+    document.getElementById("resultado").value = "";
+    return;
+  }
+  let resultado = numero1 - numero2;
+  document.getElementById("resultado").value = resultado;
+  }
+</script>
+<!-- -------------------------------------------------------------------- -->
+<script>
+    function calcularmultiplicacion() {
+    
+    let numero1String = document.getElementById("numero1").value;
+    let numero2String = document.getElementById("numero2").value;
+
+    
+    let numero1 = parseFloat(numero1String);
+    let numero2 = parseFloat(numero2String);
+
+    
+    if (isNaN(numero1) || isNaN(numero2)) {
+        alert("Por favor, ingresa números válidos");
+        document.getElementById("numero1").value = "";
+        document.getElementById("numero2").value = "";
+        document.getElementById("resultado").value = "";
+        return;
+    }
+    let resultado = numero1 * numero2;
+    document.getElementById("resultado").value = resultado;
+    }
+</script>
+ <!-- -------------------------------------------------------------------- -->
+<script>
+
+  function calcularDivision() {
+  
+  let numero1String = document.getElementById("numero1").value;
+  let numero2String = document.getElementById("numero2").value;
+
+  
+  let numero1 = parseFloat(numero1String);
+  let numero2 = parseFloat(numero2String);
+
+  
+  if (isNaN(numero1) || isNaN(numero2)) {
+    alert("Por favor, ingresa números válidos");
+    document.getElementById("numero1").value = "";
+    document.getElementById("numero2").value = "";
+    document.getElementById("resultado").value = "";
+    return;
+  }
+  let resultado = numero1 / numero2;
+  document.getElementById("resultado").value = resultado;
+
+  }
+</script>
